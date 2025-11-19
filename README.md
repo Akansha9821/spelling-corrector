@@ -196,3 +196,8 @@ Your application can now run as:
 ### ✔ Optional grammar checker (Java-powered)
 
 ---
+
+# ** Final UI **
+
+<img width="1236" height="768" alt="Screenshot 2025-11-17 at 12 55 49 PM" src="https://github.com/user-attachments/assets/030ec781-8481-43ba-a7df-e1a65da9c465" />
+
